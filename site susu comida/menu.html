@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Menu - Restaurante</title>
+
+    <!-- Fontes (Playfair Display + Source Sans Pro) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS criado anteriormente -->
+    <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+    <!-- ============================================
+         HEADER / NAVEGAÇÃO
+         ============================================ -->
+    <header class="site-header">
+        <li><a class="ativado"href="index.html">HOME</a></li>
+          <li><a class="opicoes" href="menu.html">MENU</a></li>
+          <li><a class="opicoes" href="about.html">ABOUT</a></li>
+          <li id="logo"><a href="index.html"><img src="logo.png" alt=""></a></li>
+          <li><a class="opicoes" href="">PAGES</a></li>
+          <li><a class="opicoes" href="">BLOGS</a></li>
+          <li><a class="opicoes" href="gallery.html">GALLERY</a></li>
+    </header>
+
+    <!-- ============================================
+         HERO / BANNER
+         ============================================ -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>FOOD MENU</h1>
+            <div class="hero-divider"></div>
+            <p class="breadcrumb">HOME <span>›</span> MENU</p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DAILY FOOD COURSES WITH DRINKS
+         ============================================ -->
+    <section class="menu-section">
+        <!-- Coluna esquerda: introdução -->
+        <div class="menu-intro">
+            <h2>DAILY FOOD<br />COURSES<br />WITH DRINKS</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.
+            </p>
+            <a href="#" class="btn-menu">See Full Menu</a>
+        </div>
+
+        <!-- Coluna direita: lista de pratos -->
+        <div class="menu-list">
+
+            <!-- APPETIZER -->
+            <div class="menu-category">
+                <h3 class="menu-category-title">Appetizer</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Ham &amp; Potato Sandwiches</h4>
+                        <p>(French bread baguette, smoked ham, potato salad)</p>
+                    </div>
+                    <span class="menu-item-price">$29.00</span>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Ham &amp; Potato Sandwiches</h4>
+                        <p>(French bread baguette, smoked ham, potato salad)</p>
+                    </div>
+                    <span class="menu-item-price">$29.00</span>
+                </div>
+            </div>
+
+            <!-- MAIN COURSES -->
+            <div class="menu-category">
+                <h3 class="menu-category-title">Main Courses</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Ham &amp; Potato Sandwiches</h4>
+                        <p>(French bread baguette, smoked ham, potato salad)</p>
+                    </div>
+                    <span class="menu-item-price">$29.00</span>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Ham &amp; Potato Sandwiches</h4>
+                        <p>(French bread baguette, smoked ham, potato salad)</p>
+                    </div>
+                    <span class="menu-item-price">$29.00</span>
+                </div>
+            </div>
+
+            <!-- DRINKS & JUICES -->
+            <div class="menu-category">
+                <h3 class="menu-category-title">Drinks &amp; Juices</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Ham &amp; Potato Sandwiches</h4>
+                        <p>(French bread baguette, smoked ham, potato salad)</p>
+                    </div>
+                    <span class="menu-item-price">$29.00</span>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Ham &amp; Potato Sandwiches</h4>
+                        <p>(French bread baguette, smoked ham, potato salad)</p>
+                    </div>
+                    <span class="menu-item-price">$29.00</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================================
+         CHEF'S QUOTES
+         ============================================ -->
+    <section class="chef-section">
+        <!-- Espaço para a foto do chef (definida no CSS) -->
+        <div class="chef-image" role="img" aria-label="Foto do chef"></div>
+
+        <div class="chef-quote">
+            <h2>CHEF'S<br />QUOTES</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+                reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </p>
+
+            <!-- Espaço para a assinatura (definida no CSS) -->
+            <div class="chef-signature" role="img" aria-label="Assinatura do chef"></div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CARROSSEL - MAIN COURSE
+         ============================================ -->
+    <section class="carousel">
+        <button class="carousel-arrow prev" aria-label="Anterior">‹</button>
+
+        <div class="carousel-image">
+            <div class="carousel-card">
+                <h3>Main Course</h3>
+                <p>Chicken Steak with garlic bread &amp; fries</p>
+            </div>
+        </div>
+
+        <button class="carousel-arrow next" aria-label="Próximo">›</button>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+
+            <div class="footer-col">
+                <h4>Top Products</h4>
+                <ul>
+                    <li><a href="#">Managed Website</a></li>
+                    <li><a href="#">Manage Reputation</a></li>
+                    <li><a href="#">Power Tools</a></li>
+                    <li><a href="#">Marketing Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Brand Assets</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Features</h4>
+                <ul>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Brand Assets</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Guides</a></li>
+                    <li><a href="#">Research</a></li>
+                    <li><a href="#">Experts</a></li>
+                    <li><a href="#">Agencies</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Stay updated with our latest news</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Seu e-mail" required />
+                    <button type="submit" aria-label="Inscrever">›</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright © 2024 All rights reserved. This template is made with ♥ by ColorLib</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Twitter">t</a>
+                <a href="#" aria-label="Instagram">ig</a>
+                <a href="#" aria-label="YouTube">yt</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
